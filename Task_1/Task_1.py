@@ -1,4 +1,19 @@
-
+"""
+Task - 1
+Requirements
+• Write bonus(salary, rate=0.1, *extras, **options) that returns salary * rate plus
+the extras; if options has cap, the result must not exceed it
+• Create the class Employee(name, salary) with annual_salary() and
+Manager(Employee) with team_size that overrides get_details() and uses
+super().__init__()
+• Create the custom exception InvalidSalaryError and raise it from Employee when the
+salary is negative; catch it with try/except/finally
+• Using the data below, build with a list comprehension the list of names with salary above
+50000, use map and lambda to add a 10% raise, and use filter to keep Chennai
+employees
+• Use a for loop with continue (skip salary 0) and break (stop after the first salary above
+85000)
+"""
 import csv
 
 class InvalidSalaryError(Exception):
