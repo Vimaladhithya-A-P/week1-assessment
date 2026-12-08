@@ -1,3 +1,17 @@
+"""
+Task - 4
+Git, Terminal and Notebook
+Requirements
+• Create a repository week1-assessment, work on feature/analysis and commit in at
+least 5 small steps with clear messages
+• Use the terminal to create the folder structure data/, notebooks/, reports/, src/ (use
+mkdir, mv, cp) and use grep to find 'Chennai' in the data file
+• Put the analysis in a Jupyter notebook with markdown headings and use %timeit once;
+export it to .py with nbconvert
+• Open a Pull Request, merge it into main and resolve one deliberate conflict in README.md
+• Write a README with setup steps and a 5-line summary of findings
+"""
+
 #!/usr/bin/env python
 # coding: utf-8
 
