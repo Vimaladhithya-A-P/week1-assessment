@@ -1,10 +1,23 @@
+"""
+Task - 2
+Files, APIs and Environment
+Requirements
+• Create a virtual environment and requirements.txt (requests, python-dotenv, pandas,
+matplotlib, numpy)
+• Read employees.csv with csv.DictReader and write employees.json and
+high_earners.csv (salary above 50000)
+• Store API_KEY in .env, load it with python-dotenv and add .env to .gitignore
+• GET https://jsonplaceholder.typicode.com/users with timeout=5, print id,
+name and email of the first 3 users and handle Timeout, ConnectionError and a 404 on
+/users/9999
+• Parse a nested JSON field with .get() and save the result to users.json
+"""
 
 import csv
 import json
 import os
 from dotenv import load_dotenv
 import requests
-
 
 load_dotenv()
 api_key = os.getenv("API_KEY")
